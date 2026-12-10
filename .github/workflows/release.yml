@@ -1,15 +1,7 @@
 name: Release
 
 on:
-  push:
-    tags:
-      - 'v*'
-  workflow_dispatch:
-    inputs:
-      tag:
-        description: 'Tag to release (e.g., v0.11.3)'
-        required: true
-        type: string
+  workflow_dispatch: {}
 
 env:
   # Use input tag for workflow_dispatch, or ref_name for push events

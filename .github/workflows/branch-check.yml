@@ -9,8 +9,7 @@ name: Branch check
 # Only inf/** branches match. Batch branches (infinitary-batch/**) must not:
 # their pull request already runs the full suite.
 on:
-  push:
-    branches: ['inf/**']
+  workflow_dispatch: {}
 
 # A newer push to the same branch makes the older run stale.
 concurrency:

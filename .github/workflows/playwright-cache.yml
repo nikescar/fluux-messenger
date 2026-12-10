@@ -10,9 +10,7 @@ name: Seed Playwright cache
 # Each job short-circuits in ~10s when its cache already exists for the current key.
 
 on:
-  push:
-    branches: [main]
-  workflow_dispatch:
+  workflow_dispatch: {}
 
 jobs:
   seed:

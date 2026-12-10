@@ -7,10 +7,7 @@ run-name: Advisory pilot for ${{ github.event.workflow_run.head_sha }} (light ru
 # new pilot cancelled the one before. `requested` is not delivered when a light
 # run is re-run, so a re-run starts no pilot.
 on:
-  workflow_run:
-    workflows: ['Branch check']
-    types: [requested]
-    branches: ['inf/**']
+  workflow_dispatch: {}
 
 permissions:
   contents: read

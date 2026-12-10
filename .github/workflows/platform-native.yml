@@ -27,7 +27,7 @@ jobs:
           save-rust-cache: ${{ github.ref == 'refs/heads/main' }}
           exact-gradle-cache: ${{ github.ref == 'refs/heads/main' }}
           npm-cache: npm
-      - run: npm run tauri:android:build -- --debug --target aarch64
+      - run: npm run tauri:android:build -- --debug
       # Only main saves: a cache saved from a pull request is private to it.
       # Gradle's guidance is to copy its dependency cache without the *.lock and
       # gc.properties files. Stopping the daemon first means nothing writes to
